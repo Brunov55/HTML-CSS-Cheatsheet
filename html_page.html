@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Cheatsheet</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:wght@300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="nav-bar">
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html_page.html">HTML</a></li>
+                <li><a href="css_page.html">CSS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1 class="centered-text">HTML Cheatsheet</h1>
+        
+        <!-- Document Structure -->
+        <section>
+            <h3 class="centered-text table-subtitle">Document Structure</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">!DOCTYPE</span><span class="tag">&gt;</span></td>
+                        <td>Document Type Declaration</td>
+                        <td>Declares the document type and version of HTML being used.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">html</span><span class="tag">&gt;</span></td>
+                        <td>HTML Root Element</td>
+                        <td>The root element of an HTML page containing all other elements.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">head</span><span class="tag">&gt;</span></td>
+                        <td>Document Head</td>
+                        <td>Contains metadata about the HTML document, including title, links, and scripts.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">title</span><span class="tag">&gt;</span></td>
+                        <td>Document Title</td>
+                        <td>Defines the title of the document shown in browser tabs and bookmarks.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">meta</span><span class="tag">&gt;</span></td>
+                        <td>Metadata</td>
+                        <td>Provides metadata about the HTML document, such as character encoding and viewport settings.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">link</span><span class="tag">&gt;</span></td>
+                        <td>External Resource Link</td>
+                        <td>Links to external resources like CSS files, favicons, or other documents.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">script</span><span class="tag">&gt;</span></td>
+                        <td>Script</td>
+                        <td>Embeds or references JavaScript code within the HTML document.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">style</span><span class="tag">&gt;</span></td>
+                        <td>Internal Styles</td>
+                        <td>Contains CSS styling rules for the HTML document.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">body</span><span class="tag">&gt;</span></td>
+                        <td>Document Body</td>
+                        <td>Contains the visible content of the HTML document.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Headings and Text -->
+        <section>
+            <h3 class="centered-text table-subtitle">Headings and Text</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">h1</span><span class="tag">&gt;</span>...<span class="tag">&lt;</span><span class="tag-name">h6</span><span class="tag">&gt;</span></td>
+                        <td>Headings</td>
+                        <td>Defines headings with h1 being the most important and h6 the least important.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">p</span><span class="tag">&gt;</span></td>
+                        <td>Paragraph</td>
+                        <td>Defines a paragraph of text with automatic spacing.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">br</span><span class="tag">&gt;</span></td>
+                        <td>Line Break</td>
+                        <td>Inserts a single line break without creating a new paragraph.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">hr</span><span class="tag">&gt;</span></td>
+                        <td>Horizontal Rule</td>
+                        <td>Creates a thematic break or horizontal line between content sections.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">span</span><span class="tag">&gt;</span></td>
+                        <td>Inline Span</td>
+                        <td>An inline container used to mark up a part of text or document.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">div</span><span class="tag">&gt;</span></td>
+                        <td>Division</td>
+                        <td>A block-level container used to group and style content sections.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Semantic Structure -->
+        <section>
+            <h3 class="centered-text table-subtitle">Semantic Structure</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">header</span><span class="tag">&gt;</span></td>
+                        <td>Header</td>
+                        <td>Defines a header section for a document or section, typically containing navigation and titles.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">nav</span><span class="tag">&gt;</span></td>
+                        <td>Navigation</td>
+                        <td>Defines a navigation menu with links to other pages or sections.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">main</span><span class="tag">&gt;</span></td>
+                        <td>Main Content</td>
+                        <td>Specifies the main content area of the document, excluding headers, footers, and navigation.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">section</span><span class="tag">&gt;</span></td>
+                        <td>Section</td>
+                        <td>Defines a standalone section of content with a common theme or purpose.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">article</span><span class="tag">&gt;</span></td>
+                        <td>Article</td>
+                        <td>Defines self-contained content that could be distributed independently.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">aside</span><span class="tag">&gt;</span></td>
+                        <td>Aside</td>
+                        <td>Defines content that is tangentially related to the main content, like sidebars.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">footer</span><span class="tag">&gt;</span></td>
+                        <td>Footer</td>
+                        <td>Defines a footer section containing copyright, contact info, and related links.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Lists -->
+        <section>
+            <h3 class="centered-text table-subtitle">Lists</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">ul</span><span class="tag">&gt;</span></td>
+                        <td>Unordered List</td>
+                        <td>Defines an unordered list with bullet points.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">ol</span><span class="tag">&gt;</span></td>
+                        <td>Ordered List</td>
+                        <td>Defines an ordered list with numbered items.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">li</span><span class="tag">&gt;</span></td>
+                        <td>List Item</td>
+                        <td>Defines an individual item within a list.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">dl</span><span class="tag">&gt;</span></td>
+                        <td>Description List</td>
+                        <td>Defines a description list containing terms and their descriptions.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">dt</span><span class="tag">&gt;</span></td>
+                        <td>Description Term</td>
+                        <td>Defines a term in a description list.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">dd</span><span class="tag">&gt;</span></td>
+                        <td>Description Details</td>
+                        <td>Defines the description of a term in a description list.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Links and Media -->
+        <section>
+            <h3 class="centered-text table-subtitle">Links and Media</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">a</span><span class="tag">&gt;</span></td>
+                        <td>Anchor</td>
+                        <td>Creates a hyperlink to other web pages, files, locations, or URLs.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">img</span><span class="tag">&gt;</span></td>
+                        <td>Image</td>
+                        <td>Embeds an image in the HTML document with src and alt attributes.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">video</span><span class="tag">&gt;</span></td>
+                        <td>Video</td>
+                        <td>Embeds video content with controls for playback.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">audio</span><span class="tag">&gt;</span></td>
+                        <td>Audio</td>
+                        <td>Embeds audio content with controls for playback.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">source</span><span class="tag">&gt;</span></td>
+                        <td>Media Source</td>
+                        <td>Specifies media sources for video and audio elements.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">track</span><span class="tag">&gt;</span></td>
+                        <td>Text Track</td>
+                        <td>Specifies text tracks for video and audio elements (subtitles, captions).</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">iframe</span><span class="tag">&gt;</span></td>
+                        <td>Inline Frame</td>
+                        <td>Embeds another HTML page within the current page.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">embed</span><span class="tag">&gt;</span></td>
+                        <td>Embed</td>
+                        <td>Embeds external content or applications in the HTML document.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">object</span><span class="tag">&gt;</span></td>
+                        <td>Object</td>
+                        <td>Embeds multimedia objects like PDFs, Flash, or other plugins.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Tables -->
+        <section>
+            <h3 class="centered-text table-subtitle">Tables</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">table</span><span class="tag">&gt;</span></td>
+                        <td>Table</td>
+                        <td>Defines a table structure for displaying data in rows and columns.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">thead</span><span class="tag">&gt;</span></td>
+                        <td>Table Header</td>
+                        <td>Groups header content in a table.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">tbody</span><span class="tag">&gt;</span></td>
+                        <td>Table Body</td>
+                        <td>Groups body content in a table.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">tfoot</span><span class="tag">&gt;</span></td>
+                        <td>Table Footer</td>
+                        <td>Groups footer content in a table.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">tr</span><span class="tag">&gt;</span></td>
+                        <td>Table Row</td>
+                        <td>Defines a row in a table.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">th</span><span class="tag">&gt;</span></td>
+                        <td>Table Header Cell</td>
+                        <td>Defines a header cell in a table.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">td</span><span class="tag">&gt;</span></td>
+                        <td>Table Data Cell</td>
+                        <td>Defines a data cell in a table.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">caption</span><span class="tag">&gt;</span></td>
+                        <td>Table Caption</td>
+                        <td>Defines a caption for a table.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">colgroup</span><span class="tag">&gt;</span></td>
+                        <td>Column Group</td>
+                        <td>Specifies a group of columns in a table for formatting.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">col</span><span class="tag">&gt;</span></td>
+                        <td>Column</td>
+                        <td>Specifies column properties for each column within a colgroup.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Forms -->
+        <section>
+            <h3 class="centered-text table-subtitle">Forms</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">form</span><span class="tag">&gt;</span></td>
+                        <td>Form</td>
+                        <td>Defines an interactive form for user input and data submission.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">input</span><span class="tag">&gt;</span></td>
+                        <td>Input</td>
+                        <td>Creates interactive controls for web-based forms with various types.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">label</span><span class="tag">&gt;</span></td>
+                        <td>Label</td>
+                        <td>Defines a label for a form control, improving accessibility.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">button</span><span class="tag">&gt;</span></td>
+                        <td>Button</td>
+                        <td>Creates a clickable button for form submission or JavaScript actions.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">textarea</span><span class="tag">&gt;</span></td>
+                        <td>Text Area</td>
+                        <td>Creates a multi-line text input field for longer text content.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">select</span><span class="tag">&gt;</span></td>
+                        <td>Select</td>
+                        <td>Creates a dropdown list with multiple options.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">option</span><span class="tag">&gt;</span></td>
+                        <td>Option</td>
+                        <td>Defines an option in a select dropdown or datalist.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">optgroup</span><span class="tag">&gt;</span></td>
+                        <td>Option Group</td>
+                        <td>Groups related options in a select element.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">fieldset</span><span class="tag">&gt;</span></td>
+                        <td>Field Set</td>
+                        <td>Groups related form elements together.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">legend</span><span class="tag">&gt;</span></td>
+                        <td>Legend</td>
+                        <td>Defines a caption for a fieldset element.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">datalist</span><span class="tag">&gt;</span></td>
+                        <td>Data List</td>
+                        <td>Specifies a list of pre-defined options for input controls.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">output</span><span class="tag">&gt;</span></td>
+                        <td>Output</td>
+                        <td>Represents the result of a calculation or user action.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">progress</span><span class="tag">&gt;</span></td>
+                        <td>Progress</td>
+                        <td>Represents the completion progress of a task.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">meter</span><span class="tag">&gt;</span></td>
+                        <td>Meter</td>
+                        <td>Represents a scalar measurement within a known range.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Text Formatting -->
+        <section>
+            <h3 class="centered-text table-subtitle">Text Formatting</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">strong</span><span class="tag">&gt;</span></td>
+                        <td>Strong</td>
+                        <td>Defines important text, typically displayed in bold.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">em</span><span class="tag">&gt;</span></td>
+                        <td>Emphasis</td>
+                        <td>Defines emphasized text, typically displayed in italics.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">mark</span><span class="tag">&gt;</span></td>
+                        <td>Mark</td>
+                        <td>Defines text that should be highlighted or marked for reference.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">small</span><span class="tag">&gt;</span></td>
+                        <td>Small Text</td>
+                        <td>Defines smaller text, often used for fine print or disclaimers.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">del</span><span class="tag">&gt;</span></td>
+                        <td>Deleted Text</td>
+                        <td>Defines text that has been deleted from the document.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">ins</span><span class="tag">&gt;</span></td>
+                        <td>Inserted Text</td>
+                        <td>Defines text that has been inserted into the document.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">sub</span><span class="tag">&gt;</span></td>
+                        <td>Subscript</td>
+                        <td>Defines subscript text, positioned slightly below the baseline.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">sup</span><span class="tag">&gt;</span></td>
+                        <td>Superscript</td>
+                        <td>Defines superscript text, positioned slightly above the baseline.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">code</span><span class="tag">&gt;</span></td>
+                        <td>Code</td>
+                        <td>Defines a piece of computer code, typically displayed in monospace font.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">pre</span><span class="tag">&gt;</span></td>
+                        <td>Preformatted Text</td>
+                        <td>Defines preformatted text that preserves both spaces and line breaks.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">kbd</span><span class="tag">&gt;</span></td>
+                        <td>Keyboard Input</td>
+                        <td>Defines keyboard input, typically displayed in monospace font.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">samp</span><span class="tag">&gt;</span></td>
+                        <td>Sample Output</td>
+                        <td>Defines sample output from a computer program.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">var</span><span class="tag">&gt;</span></td>
+                        <td>Variable</td>
+                        <td>Defines a variable in programming or mathematical context.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">time</span><span class="tag">&gt;</span></td>
+                        <td>Time</td>
+                        <td>Defines a specific time or a datetime.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">abbr</span><span class="tag">&gt;</span></td>
+                        <td>Abbreviation</td>
+                        <td>Defines an abbreviation or acronym with optional full description.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">acronym</span><span class="tag">&gt;</span></td>
+                        <td>Acronym</td>
+                        <td>Defines an acronym (deprecated, use abbr instead).</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">b</span><span class="tag">&gt;</span></td>
+                        <td>Bold</td>
+                        <td>Defines bold text without semantic importance (use strong for important text).</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">i</span><span class="tag">&gt;</span></td>
+                        <td>Italic</td>
+                        <td>Defines italic text without semantic emphasis (use em for emphasized text).</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">u</span><span class="tag">&gt;</span></td>
+                        <td>Underline</td>
+                        <td>Defines underlined text (avoid using for links).</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">s</span><span class="tag">&gt;</span></td>
+                        <td>Strikethrough</td>
+                        <td>Defines text that is no longer relevant or accurate.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">wbr</span><span class="tag">&gt;</span></td>
+                        <td>Word Break Opportunity</td>
+                        <td>Defines where a line break may occur in long words.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Quotations and Citations -->
+        <section>
+            <h3 class="centered-text table-subtitle">Quotations and Citations</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">blockquote</span><span class="tag">&gt;</span></td>
+                        <td>Block Quote</td>
+                        <td>Defines a section quoted from another source, typically indented.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">q</span><span class="tag">&gt;</span></td>
+                        <td>Inline Quote</td>
+                        <td>Defines a short inline quotation with automatic quotation marks.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">cite</span><span class="tag">&gt;</span></td>
+                        <td>Citation</td>
+                        <td>Defines the title of a creative work (book, movie, song, etc.).</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">dfn</span><span class="tag">&gt;</span></td>
+                        <td>Definition</td>
+                        <td>Defines a term that is being defined within the content.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Interactive Elements -->
+        <section>
+            <h3 class="centered-text table-subtitle">Interactive Elements</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">details</span><span class="tag">&gt;</span></td>
+                        <td>Details</td>
+                        <td>Defines additional details that the user can view or hide.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">summary</span><span class="tag">&gt;</span></td>
+                        <td>Summary</td>
+                        <td>Defines a visible heading for a details element.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">dialog</span><span class="tag">&gt;</span></td>
+                        <td>Dialog</td>
+                        <td>Defines a dialog box or subwindow.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">menu</span><span class="tag">&gt;</span></td>
+                        <td>Menu</td>
+                        <td>Defines a list of commands for context menus or toolbars.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">menuitem</span><span class="tag">&gt;</span></td>
+                        <td>Menu Item</td>
+                        <td>Defines a command that the user can invoke from a popup menu.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Graphics and Canvas -->
+        <section>
+            <h3 class="centered-text table-subtitle">Graphics and Canvas</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">canvas</span><span class="tag">&gt;</span></td>
+                        <td>Canvas</td>
+                        <td>Defines a drawing area for graphics using JavaScript.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">svg</span><span class="tag">&gt;</span></td>
+                        <td>Scalable Vector Graphics</td>
+                        <td>Defines a container for SVG graphics.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">figure</span><span class="tag">&gt;</span></td>
+                        <td>Figure</td>
+                        <td>Defines self-contained content like illustrations, diagrams, photos, etc.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">figcaption</span><span class="tag">&gt;</span></td>
+                        <td>Figure Caption</td>
+                        <td>Defines a caption for a figure element.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">picture</span><span class="tag">&gt;</span></td>
+                        <td>Picture</td>
+                        <td>Defines a container for multiple image sources for responsive images.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">map</span><span class="tag">&gt;</span></td>
+                        <td>Image Map</td>
+                        <td>Defines an image map with clickable areas.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">area</span><span class="tag">&gt;</span></td>
+                        <td>Image Map Area</td>
+                        <td>Defines a clickable area within an image map.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Data and Templates -->
+        <section>
+            <h3 class="centered-text table-subtitle">Data and Templates</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">template</span><span class="tag">&gt;</span></td>
+                        <td>Template</td>
+                        <td>Defines a template for content that should be hidden when the page loads.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">slot</span><span class="tag">&gt;</span></td>
+                        <td>Slot</td>
+                        <td>Defines a placeholder in a web component that can be filled with custom content.</td>
+                    </tr>
+                    <tr>
+                        <td class="html-table-code"><span class="tag">&lt;</span><span class="tag-name">data</span><span class="tag">&gt;</span></td>
+                        <td>Data</td>
+                        <td>Links a given piece of content with a machine-readable translation.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>Developed by <a href="https://github.com/brunov55">Bruno Victoria</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Cheatsheet</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:wght@300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="nav-bar">
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html_page.html">HTML</a></li>
+                <li><a href="css_page.html">CSS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1 class="centered-text">CSS Cheatsheet</h1>
+        
+        <!-- CSS Selectors -->
+        <section>
+            <h3 class="centered-text table-subtitle">CSS Selectors</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Selector</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">*</span></td>
+                        <td>Universal Selector</td>
+                        <td>Selects all elements on the page.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">element</span></td>
+                        <td>Element Selector</td>
+                        <td>Selects all elements of the specified type (e.g., p, div, h1).</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">.class</span></td>
+                        <td>Class Selector</td>
+                        <td>Selects elements with the specified class attribute.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">#id</span></td>
+                        <td>ID Selector</td>
+                        <td>Selects the element with the specified ID attribute.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">element.class</span></td>
+                        <td>Element with Class</td>
+                        <td>Selects elements of a specific type with a specific class.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">element1 element2</span></td>
+                        <td>Descendant Selector</td>
+                        <td>Selects element2 that is a descendant of element1.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">element1 > element2</span></td>
+                        <td>Child Selector</td>
+                        <td>Selects element2 that is a direct child of element1.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">element1 + element2</span></td>
+                        <td>Adjacent Sibling</td>
+                        <td>Selects element2 that immediately follows element1.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">element1 ~ element2</span></td>
+                        <td>General Sibling</td>
+                        <td>Selects element2 that follows element1 at the same level.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code">[<span class="selector">attribute</span>]</td>
+                        <td>Attribute Selector</td>
+                        <td>Selects elements with the specified attribute.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code">[<span class="selector">attribute</span>=<span class="attribute-value">value</span>]</td>
+                        <td>Attribute Value</td>
+                        <td>Selects elements with attribute equal to value.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code">[<span class="selector">attribute</span>^=<span class="attribute-value">value</span>]</td>
+                        <td>Attribute Starts With</td>
+                        <td>Selects elements with attribute starting with value.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code">[<span class="selector">attribute</span>$=<span class="attribute-value">value</span>]</td>
+                        <td>Attribute Ends With</td>
+                        <td>Selects elements with attribute ending with value.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code">[<span class="selector">attribute</span>*=<span class="attribute-value">value</span>]</td>
+                        <td>Attribute Contains</td>
+                        <td>Selects elements with attribute containing value.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">:first-child</span></td>
+                        <td>First Child</td>
+                        <td>Selects the first child element of its parent.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">:last-child</span></td>
+                        <td>Last Child</td>
+                        <td>Selects the last child element of its parent.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">:nth-child(n)</span></td>
+                        <td>Nth Child</td>
+                        <td>Selects the nth child element of its parent.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">:hover</span></td>
+                        <td>Hover</td>
+                        <td>Selects elements when the mouse hovers over them.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">:focus</span></td>
+                        <td>Focus</td>
+                        <td>Selects elements when they receive focus.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">:active</span></td>
+                        <td>Active</td>
+                        <td>Selects elements when they are being activated.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">:visited</span></td>
+                        <td>Visited</td>
+                        <td>Selects visited links.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">:link</span></td>
+                        <td>Link</td>
+                        <td>Selects unvisited links.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Box Model -->
+        <section>
+            <h3 class="centered-text table-subtitle">Box Model</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Values</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="property">width</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the width of an element's content area.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">height</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the height of an element's content area.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">margin</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the margin (space outside the border) on all sides.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">margin-top</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the top margin of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">margin-right</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the right margin of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">margin-bottom</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the bottom margin of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">margin-left</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the left margin of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">padding</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the padding (space inside the border) on all sides.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">padding-top</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the top padding of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">padding-right</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the right padding of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">padding-bottom</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the bottom padding of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">padding-left</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the left padding of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">border</span></td>
+                        <td class="css-table-code"><span class="value">width style color</span></td>
+                        <td>Sets the border on all sides with width, style, and color.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">border-width</span></td>
+                        <td class="css-table-code"><span class="value">thin, medium, thick, length</span></td>
+                        <td>Sets the width of all borders.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">border-style</span></td>
+                        <td class="css-table-code"><span class="value">none, solid, dashed, dotted, double, groove, ridge, inset, outset</span></td>
+                        <td>Sets the style of all borders.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">border-color</span></td>
+                        <td class="css-table-code"><span class="value">color, transparent, inherit</span></td>
+                        <td>Sets the color of all borders.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">border-radius</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the radius of the border corners.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">box-sizing</span></td>
+                        <td class="css-table-code"><span class="value">content-box, border-box, inherit</span></td>
+                        <td>Defines how the width and height are calculated.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Typography -->
+        <section>
+            <h3 class="centered-text table-subtitle">Typography</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Values</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="property">font-family</span></td>
+                        <td class="css-table-code"><span class="value">font-name, generic-family</span></td>
+                        <td>Sets the font family for text.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">font-size</span></td>
+                        <td class="css-table-code"><span class="value">length, %, xx-small, x-small, small, medium, large, x-large, xx-large, smaller, larger</span></td>
+                        <td>Sets the size of the font.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">font-weight</span></td>
+                        <td class="css-table-code"><span class="value">normal, bold, bolder, lighter, 100-900</span></td>
+                        <td>Sets the weight (boldness) of the font.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">font-style</span></td>
+                        <td class="css-table-code"><span class="value">normal, italic, oblique</span></td>
+                        <td>Sets the style of the font (normal, italic, or oblique).</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">font-variant</span></td>
+                        <td class="css-table-code"><span class="value">normal, small-caps</span></td>
+                        <td>Sets the font variant (normal or small-caps).</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">line-height</span></td>
+                        <td class="css-table-code"><span class="value">normal, number, length, %</span></td>
+                        <td>Sets the height of a line of text.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">text-align</span></td>
+                        <td class="css-table-code"><span class="value">left, right, center, justify</span></td>
+                        <td>Sets the horizontal alignment of text.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">text-decoration</span></td>
+                        <td class="css-table-code"><span class="value">none, underline, overline, line-through, blink</span></td>
+                        <td>Sets the decoration added to text.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">text-transform</span></td>
+                        <td class="css-table-code"><span class="value">none, capitalize, uppercase, lowercase</span></td>
+                        <td>Controls the capitalization of text.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">text-indent</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the indentation of the first line of text.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">letter-spacing</span></td>
+                        <td class="css-table-code"><span class="value">normal, length, inherit</span></td>
+                        <td>Sets the spacing between characters.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">word-spacing</span></td>
+                        <td class="css-table-code"><span class="value">normal, length, inherit</span></td>
+                        <td>Sets the spacing between words.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">white-space</span></td>
+                        <td class="css-table-code"><span class="value">normal, pre, nowrap, pre-wrap, pre-line</span></td>
+                        <td>Sets how white space inside an element is handled.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">text-shadow</span></td>
+                        <td class="css-table-code"><span class="value">h-shadow v-shadow blur-radius color</span></td>
+                        <td>Adds shadow to text.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Colors and Backgrounds -->
+        <section>
+            <h3 class="centered-text table-subtitle">Colors and Backgrounds</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Values</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="property">color</span></td>
+                        <td class="css-table-code"><span class="value">color, inherit</span></td>
+                        <td>Sets the color of text.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">background-color</span></td>
+                        <td class="css-table-code"><span class="value">color, transparent, inherit</span></td>
+                        <td>Sets the background color of an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">background-image</span></td>
+                        <td class="css-table-code"><span class="value">url(), none, inherit</span></td>
+                        <td>Sets a background image for an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">background-repeat</span></td>
+                        <td class="css-table-code"><span class="value">repeat, repeat-x, repeat-y, no-repeat, inherit</span></td>
+                        <td>Sets how a background image is repeated.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">background-attachment</span></td>
+                        <td class="css-table-code"><span class="value">scroll, fixed, local, inherit</span></td>
+                        <td>Sets whether a background image is fixed or scrolls.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">background-position</span></td>
+                        <td class="css-table-code"><span class="value">left, right, center, top, bottom, x%, y%, xpos, ypos, inherit, initial</span></td>
+                        <td>Sets the starting position of a background image.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">background-size</span></td>
+                        <td class="css-table-code"><span class="value">auto, cover, contain, length, %</span></td>
+                        <td>Sets the size of background images.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">background</span></td>
+                        <td class="css-table-code"><span class="value">color image position/size repeat attachment</span></td>
+                        <td>Shorthand property for all background properties.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">opacity</span></td>
+                        <td class="css-table-code"><span class="value">number (0-1), inherit</span></td>
+                        <td>Sets the opacity level for an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">rgba()</span></td>
+                        <td class="css-table-code"><span class="value">red green blue alpha</span></td>
+                        <td>Defines colors with red, green, blue, and alpha values.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">hsla()</span></td>
+                        <td class="css-table-code"><span class="value">hue saturation lightness alpha</span></td>
+                        <td>Defines colors with hue, saturation, lightness, and alpha values.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Layout and Positioning -->
+        <section>
+            <h3 class="centered-text table-subtitle">Layout and Positioning</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Values</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="property">display</span></td>
+                        <td class="css-table-code"><span class="value">block, inline, inline-block, flex, grid, none, table, table-cell, table-row</span></td>
+                        <td>Sets how an element is displayed.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">position</span></td>
+                        <td class="css-table-code"><span class="value">static, relative, absolute, fixed, sticky</span></td>
+                        <td>Sets the positioning method for an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">top</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the top position of a positioned element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">right</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the right position of a positioned element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">bottom</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the bottom position of a positioned element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">left</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the left position of a positioned element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">z-index</span></td>
+                        <td class="css-table-code"><span class="value">auto, number, inherit</span></td>
+                        <td>Sets the stack order of positioned elements.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">float</span></td>
+                        <td class="css-table-code"><span class="value">left, right, none, inherit</span></td>
+                        <td>Sets how an element should float.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">clear</span></td>
+                        <td class="css-table-code"><span class="value">none, left, right, both, inherit</span></td>
+                        <td>Sets which sides of an element other floating elements are not allowed.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">overflow</span></td>
+                        <td class="css-table-code"><span class="value">visible, hidden, scroll, auto, inherit</span></td>
+                        <td>Sets what happens if content overflows an element's box.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">visibility</span></td>
+                        <td class="css-table-code"><span class="value">visible, hidden, collapse, inherit</span></td>
+                        <td>Sets whether an element is visible or hidden.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">clip</span></td>
+                        <td class="css-table-code"><span class="value">auto, rect(), inherit</span></td>
+                        <td>Clips an absolutely positioned element.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Flexbox -->
+        <section>
+            <h3 class="centered-text table-subtitle">Flexbox</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Values</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="property">display: flex</span></td>
+                        <td class="css-table-code"><span class="value">flex, inline-flex</span></td>
+                        <td>Creates a flex container.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">flex-direction</span></td>
+                        <td class="css-table-code"><span class="value">row, row-reverse, column, column-reverse</span></td>
+                        <td>Sets the direction of flex items.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">flex-wrap</span></td>
+                        <td class="css-table-code"><span class="value">nowrap, wrap, wrap-reverse</span></td>
+                        <td>Sets whether flex items wrap to new lines.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">flex-flow</span></td>
+                        <td class="css-table-code"><span class="value">direction wrap</span></td>
+                        <td>Shorthand for flex-direction and flex-wrap.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">justify-content</span></td>
+                        <td class="css-table-code"><span class="value">flex-start, flex-end, center, space-between, space-around, space-evenly</span></td>
+                        <td>Aligns flex items along the main axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">align-items</span></td>
+                        <td class="css-table-code"><span class="value">flex-start, flex-end, center, baseline, stretch</span></td>
+                        <td>Aligns flex items along the cross axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">align-content</span></td>
+                        <td class="css-table-code"><span class="value">flex-start, flex-end, center, space-between, space-around, stretch</span></td>
+                        <td>Aligns flex lines when there is extra space.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">order</span></td>
+                        <td class="css-table-code"><span class="value">number, inherit</span></td>
+                        <td>Sets the order of flex items.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">flex-grow</span></td>
+                        <td class="css-table-code"><span class="value">number, inherit</span></td>
+                        <td>Sets how much a flex item can grow relative to other items.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">flex-shrink</span></td>
+                        <td class="css-table-code"><span class="value">number, inherit</span></td>
+                        <td>Sets how much a flex item can shrink relative to other items.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">flex-basis</span></td>
+                        <td class="css-table-code"><span class="value">auto, length, %, inherit</span></td>
+                        <td>Sets the initial main size of a flex item.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">flex</span></td>
+                        <td class="css-table-code"><span class="value">grow shrink basis</span></td>
+                        <td>Shorthand for flex-grow, flex-shrink, and flex-basis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">align-self</span></td>
+                        <td class="css-table-code"><span class="value">auto, flex-start, flex-end, center, baseline, stretch</span></td>
+                        <td>Overrides align-items for individual flex items.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Grid -->
+        <section>
+            <h3 class="centered-text table-subtitle">CSS Grid</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Values</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="property">display: grid</span></td>
+                        <td class="css-table-code"><span class="value">grid, inline-grid</span></td>
+                        <td>Creates a grid container.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-template-columns</span></td>
+                        <td class="css-table-code"><span class="value">none, length, %, fr, auto, minmax(), repeat()</span></td>
+                        <td>Defines the columns in a grid layout.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-template-rows</span></td>
+                        <td class="css-table-code"><span class="value">none, length, %, fr, auto, minmax(), repeat()</span></td>
+                        <td>Defines the rows in a grid layout.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-template-areas</span></td>
+                        <td class="css-table-code"><span class="value">none, area-names</span></td>
+                        <td>Defines grid areas by referencing grid area names.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-template</span></td>
+                        <td class="css-table-code"><span class="value">rows / columns areas</span></td>
+                        <td>Shorthand for grid-template-rows, grid-template-columns, and grid-template-areas.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-column-gap</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the gap between columns in a grid.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-row-gap</span></td>
+                        <td class="css-table-code"><span class="value">length, %, inherit</span></td>
+                        <td>Sets the gap between rows in a grid.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-gap</span></td>
+                        <td class="css-table-code"><span class="value">row-gap column-gap</span></td>
+                        <td>Shorthand for grid-row-gap and grid-column-gap.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">justify-items</span></td>
+                        <td class="css-table-code"><span class="value">start, end, center, stretch</span></td>
+                        <td>Aligns grid items along the inline axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">align-items</span></td>
+                        <td class="css-table-code"><span class="value">start, end, center, stretch</span></td>
+                        <td>Aligns grid items along the block axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">justify-content</span></td>
+                        <td class="css-table-code"><span class="value">start, end, center, stretch, space-around, space-between, space-evenly</span></td>
+                        <td>Aligns the entire grid along the inline axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">align-content</span></td>
+                        <td class="css-table-code"><span class="value">start, end, center, stretch, space-around, space-between, space-evenly</span></td>
+                        <td>Aligns the entire grid along the block axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-column-start</span></td>
+                        <td class="css-table-code"><span class="value">auto, line-number, span n, area-name</span></td>
+                        <td>Defines where a grid item starts on the column axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-column-end</span></td>
+                        <td class="css-table-code"><span class="value">auto, line-number, span n, area-name</span></td>
+                        <td>Defines where a grid item ends on the column axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-row-start</span></td>
+                        <td class="css-table-code"><span class="value">auto, line-number, span n, area-name</span></td>
+                        <td>Defines where a grid item starts on the row axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-row-end</span></td>
+                        <td class="css-table-code"><span class="value">auto, line-number, span n, area-name</span></td>
+                        <td>Defines where a grid item ends on the row axis.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">grid-area</span></td>
+                        <td class="css-table-code"><span class="value">row-start / column-start / row-end / column-end</span></td>
+                        <td>Shorthand for grid-row-start, grid-column-start, grid-row-end, and grid-column-end.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Transforms and Animations -->
+        <section>
+            <h3 class="centered-text table-subtitle">Transforms and Animations</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Values</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="property">transform</span></td>
+                        <td class="css-table-code"><span class="value">none, translate(), rotate(), scale(), skew(), matrix()</span></td>
+                        <td>Applies 2D or 3D transformations to an element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">transform-origin</span></td>
+                        <td class="css-table-code"><span class="value">x-axis, y-axis, z-axis</span></td>
+                        <td>Sets the origin for transformations.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">transition</span></td>
+                        <td class="css-table-code"><span class="value">property, duration, timing-function, delay</span></td>
+                        <td>Shorthand for transition properties.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">transition-property</span></td>
+                        <td class="css-table-code"><span class="value">none, all, property-name</span></td>
+                        <td>Specifies which CSS properties to transition.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">transition-duration</span></td>
+                        <td class="css-table-code"><span class="value">time, inherit</span></td>
+                        <td>Specifies how long a transition should take.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">transition-timing-function</span></td>
+                        <td class="css-table-code"><span class="value">ease, linear, ease-in, ease-out, ease-in-out, cubic-bezier()</span></td>
+                        <td>Specifies the speed curve of the transition.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">transition-delay</span></td>
+                        <td class="css-table-code"><span class="value">time, inherit</span></td>
+                        <td>Specifies when the transition will start.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">animation</span></td>
+                        <td class="css-table-code"><span class="value">name, duration, timing-function, delay, iteration-count, direction, fill-mode</span></td>
+                        <td>Shorthand for animation properties.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">animation-name</span></td>
+                        <td class="css-table-code"><span class="value">keyframename, none, inherit</span></td>
+                        <td>Specifies the name of the @keyframes animation.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">animation-duration</span></td>
+                        <td class="css-table-code"><span class="value">time, inherit</span></td>
+                        <td>Specifies how long an animation should take.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">animation-timing-function</span></td>
+                        <td class="css-table-code"><span class="value">ease, linear, ease-in, ease-out, ease-in-out, cubic-bezier()</span></td>
+                        <td>Specifies the speed curve of the animation.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">animation-delay</span></td>
+                        <td class="css-table-code"><span class="value">time, inherit</span></td>
+                        <td>Specifies when the animation will start.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">animation-iteration-count</span></td>
+                        <td class="css-table-code"><span class="value">number, infinite, inherit</span></td>
+                        <td>Specifies the number of times an animation should run.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">animation-direction</span></td>
+                        <td class="css-table-code"><span class="value">normal, reverse, alternate, alternate-reverse, inherit</span></td>
+                        <td>Specifies whether an animation should play forwards, backwards, or alternating.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">animation-fill-mode</span></td>
+                        <td class="css-table-code"><span class="value">none, forwards, backwards, both, inherit</span></td>
+                        <td>Specifies what values are applied before/after the animation.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="property">@keyframes</span></td>
+                        <td class="css-table-code"><span class="value">animationname { keyframes-selector { css-styles; } }</span></td>
+                        <td>Defines the animation sequence.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Units -->
+        <section>
+            <h3 class="centered-text table-subtitle">CSS Units</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Unit</th>
+                        <th>Type</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="value">px</span></td>
+                        <td>Absolute</td>
+                        <td>Pixels - 1px = 1/96th of 1 inch.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">pt</span></td>
+                        <td>Absolute</td>
+                        <td>Points - 1pt = 1/72nd of 1 inch.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">pc</span></td>
+                        <td>Absolute</td>
+                        <td>Picas - 1pc = 12pt.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">in</span></td>
+                        <td>Absolute</td>
+                        <td>Inches - 1in = 96px.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">mm</span></td>
+                        <td>Absolute</td>
+                        <td>Millimeters - 1mm = 3.7795275591px.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">cm</span></td>
+                        <td>Absolute</td>
+                        <td>Centimeters - 1cm = 37.795275591px.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">%</span></td>
+                        <td>Relative</td>
+                        <td>Percentage - relative to parent element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">em</span></td>
+                        <td>Relative</td>
+                        <td>Relative to the font-size of the element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">rem</span></td>
+                        <td>Relative</td>
+                        <td>Relative to the font-size of the root element.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">vw</span></td>
+                        <td>Relative</td>
+                        <td>Viewport width - 1vw = 1% of viewport width.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">vh</span></td>
+                        <td>Relative</td>
+                        <td>Viewport height - 1vh = 1% of viewport height.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">vmin</span></td>
+                        <td>Relative</td>
+                        <td>Viewport minimum - 1vmin = 1% of viewport's smaller dimension.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">vmax</span></td>
+                        <td>Relative</td>
+                        <td>Viewport maximum - 1vmax = 1% of viewport's larger dimension.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">ch</span></td>
+                        <td>Relative</td>
+                        <td>Width of the "0" character in the current font.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">ex</span></td>
+                        <td>Relative</td>
+                        <td>Height of the "x" character in the current font.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="value">fr</span></td>
+                        <td>Grid</td>
+                        <td>Fractional unit for CSS Grid - represents a fraction of available space.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Media Queries -->
+        <section>
+            <h3 class="centered-text table-subtitle">Media Queries</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Query</th>
+                        <th>Breakpoint</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media screen</span></td>
+                        <td>All screen devices</td>
+                        <td>Applies styles to screen devices only.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media print</span></td>
+                        <td>Print media</td>
+                        <td>Applies styles when printing.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media (max-width: 480px)</span></td>
+                        <td>Mobile phones</td>
+                        <td>Applies styles for screens smaller than 480px.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media (max-width: 768px)</span></td>
+                        <td>Tablets</td>
+                        <td>Applies styles for screens smaller than 768px.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media (max-width: 1024px)</span></td>
+                        <td>Small laptops</td>
+                        <td>Applies styles for screens smaller than 1024px.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media (min-width: 1200px)</span></td>
+                        <td>Large screens</td>
+                        <td>Applies styles for screens larger than 1200px.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media (orientation: portrait)</span></td>
+                        <td>Portrait orientation</td>
+                        <td>Applies styles when device is in portrait mode.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media (orientation: landscape)</span></td>
+                        <td>Landscape orientation</td>
+                        <td>Applies styles when device is in landscape mode.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media (prefers-color-scheme: dark)</span></td>
+                        <td>Dark mode preference</td>
+                        <td>Applies styles when user prefers dark mode.</td>
+                    </tr>
+                    <tr>
+                        <td class="css-table-code"><span class="selector">@media (prefers-reduced-motion: reduce)</span></td>
+                        <td>Reduced motion preference</td>
+                        <td>Applies styles when user prefers reduced motion.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>Developed by <a href="https://github.com/brunov55">Bruno Victoria</a></p>
+    </footer>
+</body>
+</html>

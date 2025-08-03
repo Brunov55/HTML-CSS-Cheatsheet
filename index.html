@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheatsheet HTML & CSS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:wght@300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="nav-bar">
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html_page.html">HTML</a></li>
+                <li><a href="css_page.html">CSS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1 class="main-title centered-text">Welcome to my Cheatsheet for HTML & CSS</h1>
+        <section class="info-section">
+            <p class="centered-text">Web development begins with two core technologies: HTML for structure and CSS for style. Whether you're just starting or need a quick refresher, this cheatsheet brings together the most important concepts from both worlds.</p>
+        </section>
+        <section class="info-section">
+            <h2 class="sub-title">What is HTML?</h2>
+            <p>HTML (HyperText Markup Language) is the standard language used to create the content and structure of web pages. It defines elements like headings, paragraphs, images, links, lists, tables, forms, and more — essentially telling the browser what to show.</p>
+            <p>Each element in HTML is represented by tags such as <span class="tag">&lt;</span><span class="tag-name">h1</span><span class="tag">&gt;</span>, <span class="tag">&lt;</span><span class="tag-name">p</span><span class="tag">&gt;</span>, <span class="tag">&lt;</span><span class="tag-name">img</span><span class="tag">&gt;</span>, or <span class="tag">&lt;</span><span class="tag-name">a</span><span class="tag">&gt;</span>. These tags are nested in a meaningful way to reflect the logical structure of a document. HTML is not a programming language — it's a markup language, which means it annotates content rather than executing logic.</p>
+            <h3 class="sub-sub-title">Key concepts to understand in HTML include:</h3>
+            <ul>
+                <li><b>Document Structure:</b> Every HTML page follows a standard structure using <span class="tag">&lt;</span><span class="tag-name">!DOCTYPE html</span><span class="tag">&gt;</span>, <span class="tag">&lt;</span><span class="tag-name">html</span><span class="tag">&gt;</span>, <span class="tag">&lt;</span><span class="tag-name">head</span><span class="tag">&gt;</span>, and <span class="tag">&lt;</span><span class="tag-name">body</span><span class="tag">&gt;</span>.</li>
+                <li><b>Tags & Elements:</b> Basic building blocks, usually come in opening & closing pairs.</li>
+                <li><b>Attributes:</b> Provide additional information to elements (like <span class="attribute">href</span>, <span class="attribute">src</span>, or <span class="attribute">alt</span>).</li>
+                <li><b>Semantic HTML:</b> Using meaningful tags like <span class="tag">&lt;</span><span class="tag-name">article</span><span class="tag">&gt;</span>, <span class="tag">&lt;</span><span class="tag-name">nav</span><span class="tag">&gt;</span>, <span class="tag">&lt;</span><span class="tag-name">section</span><span class="tag">&gt;</span> improves accessibility and SEO.</li>
+            </ul>
+            <p>HTML gives your content a structure, but without styling, it looks plain and unformatted. That’s where CSS comes in.</p>
+        </section>
+        <section class="info-section">
+            <h2 class="sub-title">What is CSS?</h2>
+                <p>CSS (Cascading Style Sheets) is the language that describes how HTML elements are presented on screen. It controls the look and feel of a website, including colors, spacing, fonts, layout, responsiveness, animations, and more.</p>
+                <p>CSS uses selectors to target HTML elements and applies rules to style them. These rules consist of properties and values, such as <span class="property">color</span><span class="colons">:</span> <span class="value">red</span><span class="semicolon">;</span></span> or <span class="property">font-size</span><span class="colons">:</span> <span class="value">16px</span><span class="semicolon">;</span>.</p>
+                <h3 class="sub-sub-title">Key concepts to understand in CSS include:</h3>
+                <ul>
+                    <li><b>Selectors:</b> Used to target HTML elements and apply styles to them.</li>
+                    <li><b>Properties:</b> The characteristics of an element that can be styled, such as <span class="property">color</span>, <span class="property">font-size</span>, and more.</li>
+                    <li><b>Values:</b> The specific values assigned to properties, such as <span class="value">red</span>, <span class="value">16px</span>, or <span class="value">blue</span>.</li>
+                    <li><b>Box Model:</b> Every element is considered a box with properties like <span class="property">width</span>, <span class="property">height</span>, <span class="property">padding</span>, <span class="property">margin</span>, and <span class="property">border</span>.</li>
+                    <li><b>Responsive Design:</b> Using media queries and flexible units (like <span class="value">%</span>, <span class="value">em</span>, <span class="value">rem</span>) to adapt to different screen sizes.</li>
+                    <li><b>Cascading and Specificity:</b> Rules are applied based on their specificity, with more specific rules overriding less specific ones.</li>
+                </ul>
+        </section>
+        <section class="code-example">           
+            <h2 class="sub-title">Code Example</h2>
+            <div class="code-example-container-flex">
+                <div class="container">
+                    <p>Here is an example of HTML to create a simple webpage.</p>
+                    <pre class="code-example-container"><code><span class="tag">&lt;</span><span class="tag">!DOCTYPE html</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;</span><span class="tag-name">html</span><span class="attribute"> lang</span>=<span class="attribute-value">"en"</span><span class="tag">&gt;</span>
+        <span class="tag">&lt;</span><span class="tag-name">head</span><span class="tag">&gt;</span>
+            <span class="tag">&lt;</span><span class="tag-name">title</span><span class="tag">&gt;</span><span class="code-content">My Website</span><span class="tag">&lt;/</span><span class="tag-name">title</span><span class="tag">&gt;</span>
+            <span class="tag">&lt;</span><span class="tag-name">meta</span><span class="attribute"> charset</span>=<span class="attribute-value">"UTF-8"</span><span class="tag">&gt;</span>
+            <span class="tag">&lt;</span><span class="tag-name">link</span><span class="attribute"> rel</span>=<span class="attribute-value">"stylesheet"</span><span class="attribute"> href</span>=<span class="attribute-value">"style.css"</span><span class="tag">&gt;</span>
+        <span class="tag">&lt;/</span><span class="tag-name">head</span><span class="tag">&gt;</span>
+        <span class="tag">&lt;</span><span class="tag-name">body</span><span class="tag">&gt;</span>
+            <span class="tag">&lt;</span><span class="tag-name">h1</span><span class="tag">&gt;</span><span class="code-content">Hello, World!</span><span class="tag">&lt;/</span><span class="tag-name">h1</span><span class="tag">&gt;</span>
+        <span class="tag">&lt;/</span><span class="tag-name">body</span><span class="tag">&gt;</span>  
+    <span class="tag">&lt;/</span><span class="tag-name">html</span><span class="tag">&gt;</span></code></pre>
+                </div>
+                <div class="container"> 
+                    <p>This is an example of CSS to style the HTML code.</p>
+                    <pre class="code-example-container"><code><span class="selector">body</span> {
+    <span class="property">background-color</span><span class="colons">:</span> <span class="value">lightblue</span><span class="semicolon">;</span>
+    <span class="property">font-family</span><span class="colons">:</span> <span class="value">Arial, sans-serif</span><span class="semicolon">;</span>
+}<br>
+<span class="selector">h1</span> {
+    <span class="property">color</span><span class="colons">:</span> <span class="value">darkblue</span><span class="semicolon">;</span>
+    <span class="property">font-size</span><span class="colons">:</span> <span class="value">2em</span><span class="semicolon">;</span>
+    <span class="property">text-align</span><span class="colons">:</span> <span class="value">center</span><span class="semicolon">;</span>
+    <span class="property">padding</span><span class="colons">:</span> <span class="value">1em</span><span class="semicolon">;</span>
+}</code></pre>
+                </div>
+            </div>
+        </section>
+        <br>
+    </main>
+    <footer class="footer">
+        <p>Developed by <a href="https://github.com/brunov55">Bruno Victoria</a></p>
+    </footer>
+</body>
+</html>
